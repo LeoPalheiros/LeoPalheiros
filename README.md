@@ -117,16 +117,14 @@
 
 ###
 
-<table width="100%">
-  <tr>
-    <td align="left" valign="middle" width="50%">
-      <h3 align="left">📫 Contato</h3>
-      <a href="https://www.linkedin.com/in/leonardo-palheiros/" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" /></a>
-      <br>
-      <a href="mailto:leonardopalheiros@hotmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="E-mail" /></a>
-    </td>
-    <td align="right" valign="middle" width="50%">
-      <img src="https://i.pinimg.com/originals/3b/33/b9/3b33b96fa74811c3bdb0c81689662080.gif" height="150" alt="Gif de anime" />
-    </td>
-  </tr>
-</table>
+<img align="right" hspace="32" src="https://i.pinimg.com/originals/3b/33/b9/3b33b96fa74811c3bdb0c81689662080.gif" height="150" alt="Gif de anime" />
+
+<h3 align="left">&emsp;&emsp;📫 Contato</h3>
+
+<p align="left">
+  &emsp;&emsp;<a href="https://www.linkedin.com/in/leonardo-palheiros/" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" /></a>
+  <br>
+  &emsp;&emsp;<a href="mailto:leonardopalheiros@hotmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="E-mail" /></a>
+</p>
+
+<br clear="all">
