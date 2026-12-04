@@ -72,32 +72,54 @@
 
 <h3 align="left">💼 Projetos em Destaque</h3>
 
-<p align="left">
-  <a href="https://pizzaria-app-nine.vercel.app" target="_blank"><img src="assets/card-forno-nobre.svg" width="260" alt="Forno Nobre: cardápio, carrinho e pedido via WhatsApp" /></a>
-  <a href="https://clareira-portal-wmkm.vercel.app" target="_blank"><img src="assets/card-clareira.svg" width="260" alt="Clareira: portal de sustentabilidade com mapa" /></a>
-  <a href="https://site-de-restaurante-eight.vercel.app" target="_blank"><img src="assets/card-restaurante.svg" width="260" alt="Site de Restaurante" /></a>
-</p>
-
-<p align="left">
-  <a href="https://lista-de-contatos-three-rho.vercel.app" target="_blank"><img src="assets/card-contatos.svg" width="260" alt="Lista de Contatos" /></a>
-  <a href="https://landing-page-interstellar-seven.vercel.app" target="_blank"><img src="assets/card-interstellar.svg" width="260" alt="Landing Page Interstellar" /></a>
-  <a href="https://clone-disney-plus-pink-tau.vercel.app" target="_blank"><img src="assets/card-disney.svg" width="260" alt="Clone DisneyPlus" /></a>
-</p>
-
-###
-
-<div align="right">
-<table>
+<table width="100%">
   <tr>
-    <td align="left" valign="middle">
-      <h3 align="left">📫 Contato</h3>
-      <a href="https://www.linkedin.com/in/leonardo-palheiros/" target="_blank"><img src="assets/botao-linkedin.svg" width="220" alt="LinkedIn" /></a>
+    <td align="center" width="33%">
       <br>
-      <a href="mailto:SEU-EMAIL@gmail.com"><img src="assets/botao-email.svg" width="220" alt="Enviar e-mail" /></a>
+      <a href="https://pizzaria-app-nine.vercel.app" target="_blank"><b>🍕 Forno Nobre</b></a>
+      <br><sub>Pizzaria com carrinho e pedido no WhatsApp</sub>
+      <br><br>
     </td>
-    <td>
-      <img src="https://i.pinimg.com/originals/3b/33/b9/3b33b96fa74811c3bdb0c81689662080.gif" height="150" alt="Gif de anime" />
+    <td align="center" width="33%">
+      <br>
+      <a href="https://clareira-portal-wmkm.vercel.app" target="_blank"><b>🌳 Clareira</b></a>
+      <br><sub>Portal de sustentabilidade com mapa</sub>
+      <br><br>
+    </td>
+    <td align="center" width="33%">
+      <br>
+      <a href="https://site-de-restaurante-eight.vercel.app" target="_blank"><b>🍽️ Site de Restaurante</b></a>
+      <br><sub>Site responsivo para restaurante</sub>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <br>
+      <a href="https://lista-de-contatos-three-rho.vercel.app" target="_blank"><b>📇 Lista de Contatos</b></a>
+      <br><sub>Cadastro e organização de contatos</sub>
+      <br><br>
+    </td>
+    <td align="center" width="33%">
+      <br>
+      <a href="https://landing-page-interstellar-seven.vercel.app" target="_blank"><b>🚀 Landing Page Interstellar</b></a>
+      <br><sub>Landing page responsiva</sub>
+      <br><br>
+    </td>
+    <td align="center" width="33%">
+      <br>
+      <a href="https://clone-disney-plus-pink-tau.vercel.app" target="_blank"><b>🎬 Clone DisneyPlus</b></a>
+      <br><sub>Clone da interface do Disney+</sub>
+      <br><br>
     </td>
   </tr>
 </table>
-</div>
+
+###
+
+<table width="100%">
+  <tr>
+    <td align="left" valign="middle" width="50%">
+      <h3 align="left">📫 Contato</h3>
+      <a href="https://www.linkedin.com/in/leonardo-palheiros/" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" /></a>
+      <br>
