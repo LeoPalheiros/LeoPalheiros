@@ -72,91 +72,32 @@
 
 <h3 align="left">💼 Projetos em Destaque</h3>
 
-<div align="left" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px;">
+<p align="left">
+  <a href="https://pizzaria-app-nine.vercel.app" target="_blank"><img src="assets/card-forno-nobre.svg" width="260" alt="Forno Nobre: cardápio, carrinho e pedido via WhatsApp" /></a>
+  <a href="https://clareira-portal-wmkm.vercel.app" target="_blank"><img src="assets/card-clareira.svg" width="260" alt="Clareira: portal de sustentabilidade com mapa" /></a>
+  <a href="https://site-de-restaurante-eight.vercel.app" target="_blank"><img src="assets/card-restaurante.svg" width="260" alt="Site de Restaurante" /></a>
+</p>
 
-  <a href="https://site-de-restaurante-eight.vercel.app" target="_blank" style="text-decoration: none;">
-    <div style="
-      border: 1px solid #2f2f2f;
-      border-radius: 8px;
-      padding: 14px 18px;
-      min-width: 230px;
-      text-align: center;
-      background-color: #0d1117;
-      color: #ffffff;
-      font-weight: 600;">
-      🍽️ Site de Restaurante
-    </div>
-  </a>
-
-  <a href="https://lista-de-contatos-three-rho.vercel.app" target="_blank" style="text-decoration: none;">
-    <div style="
-      border: 1px solid #2f2f2f;
-      border-radius: 8px;
-      padding: 14px 18px;
-      min-width: 230px;
-      text-align: center;
-      background-color: #0d1117;
-      color: #ffffff;
-      font-weight: 600;">
-      📇 Lista de Contatos
-    </div>
-  </a>
-
-  <a href="https://landing-page-interstellar-seven.vercel.app" target="_blank" style="text-decoration: none;">
-    <div style="
-      border: 1px solid #2f2f2f;
-      border-radius: 8px;
-      padding: 14px 18px;
-      min-width: 230px;
-      text-align: center;
-      background-color: #0d1117;
-      color: #ffffff;
-      font-weight: 600;">
-      🚀 Landing Page Interstellar
-    </div>
-  </a>
-
-  <a href="https://clone-disney-plus-pink-tau.vercel.app" target="_blank" style="text-decoration: none;">
-    <div style="
-      border: 1px solid #2f2f2f;
-      border-radius: 8px;
-      padding: 14px 18px;
-      min-width: 230px;
-      text-align: center;
-      background-color: #0d1117;
-      color: #ffffff;
-      font-weight: 600;">
-      🎬 Clone DisneyPlus
-    </div>
-  </a>
-
-</div>
+<p align="left">
+  <a href="https://lista-de-contatos-three-rho.vercel.app" target="_blank"><img src="assets/card-contatos.svg" width="260" alt="Lista de Contatos" /></a>
+  <a href="https://landing-page-interstellar-seven.vercel.app" target="_blank"><img src="assets/card-interstellar.svg" width="260" alt="Landing Page Interstellar" /></a>
+  <a href="https://clone-disney-plus-pink-tau.vercel.app" target="_blank"><img src="assets/card-disney.svg" width="260" alt="Clone DisneyPlus" /></a>
+</p>
 
 ###
 
+<div align="right">
 <table>
   <tr>
+    <td align="left" valign="middle">
+      <h3 align="left">📫 Contato</h3>
+      <a href="https://www.linkedin.com/in/leonardo-palheiros/" target="_blank"><img src="assets/botao-linkedin.svg" width="220" alt="LinkedIn" /></a>
+      <br>
+      <a href="mailto:SEU-EMAIL@gmail.com"><img src="assets/botao-email.svg" width="220" alt="Enviar e-mail" /></a>
+    </td>
     <td>
-      <img src="https://i.pinimg.com/originals/3b/33/b9/3b33b96fa74811c3bdb0c81689662080.gif" height="150"/>
+      <img src="https://i.pinimg.com/originals/3b/33/b9/3b33b96fa74811c3bdb0c81689662080.gif" height="150" alt="Gif de anime" />
     </td>
   </tr>
 </table>
-
-###
-
-<h3 align="left">📫 Contato</h3>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/leonardo-palheiros/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg"
-         width="52" height="40" alt="LinkedIn" />
-  </a>
-  <a href="mailto:leonardopalheiros@hotmail.com">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg"
-         width="52" height="40" alt="Email" />
-  </a>
 </div>
-
-###
