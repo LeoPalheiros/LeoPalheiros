@@ -20,6 +20,19 @@
 
 ###
 
+<table width="100%">
+  <tr>
+    <td align="center">
+      <br>
+      <a href="https://portfolio-leonardo-palheiros.vercel.app/" target="_blank"><b>🏰 Conheça o meu portfólio completo</b></a>
+      <br><sub>Projetos, trajetória, arsenal técnico e currículo para download · Disponível para freelance</sub>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+###
+
 <h4 align="left">🎯 Hobbies & Interesses</h4>
 
 ###
